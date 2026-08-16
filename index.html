@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Açougue 80ção — carnes selecionadas, espetos, kits para churrasco e delivery em São José dos Campos.">
+  <title>Açougue 80ção | Link na Bio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+  <div class="page">
+    <header class="profile">
+      <div class="brand-mark" aria-label="Açougue 80ção">
+        <span class="number">80</span>
+        <span class="suffix">ÇÃO</span>
+      </div>
+
+      <div class="verified"><i class="fa-solid fa-circle-check"></i> AÇOUGUE 80ÇÃO</div>
+      <p>Carne de qualidade para o seu churrasco. 🥩🔥</p>
+      <small>São José dos Campos • Santana</small>
+    </header>
+
+    <main>
+      <a class="hero-button" href="https://wa.me/5512981364840" target="_blank" rel="noopener">
+        <span class="icon"><i class="fa-brands fa-whatsapp"></i></span>
+        <span class="copy"><b>FAÇA SEU PEDIDO</b><em>WhatsApp • Delivery</em></span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+      <section class="quick-grid">
+        <a href="#ofertas"><i class="fa-solid fa-fire"></i><b>Ofertas</b><small>do dia</small></a>
+        <a href="#catalogo"><i class="fa-solid fa-drumstick-bite"></i><b>Catálogo</b><small>de carnes</small></a>
+        <a href="#delivery"><i class="fa-solid fa-motorcycle"></i><b>Delivery</b><small>em casa</small></a>
+      </section>
+
+      <section id="ofertas" class="section">
+        <div class="section-heading"><span></span><h2>🔥 Ofertas em destaque</h2><span></span></div>
+        <div class="offers">
+          <article><div class="emoji">🥩</div><div><b>Contra Filé</b><small>Corte selecionado</small></div><strong>Consulte</strong></article>
+          <article><div class="emoji">🥩</div><div><b>Picanha</b><small>Para o churrasco</small></div><strong>Consulte</strong></article>
+          <article><div class="emoji">🔥</div><div><b>Espetinhos</b><small>5 unidades</small></div><strong>Confira</strong></article>
+        </div>
+      </section>
+
+      <section id="catalogo" class="section">
+        <div class="section-heading"><span></span><h2>🥩 Encontre seu favorito</h2><span></span></div>
+        <div class="catalog">
+          <a href="https://wa.me/5512981364840?text=Olá!%20Quero%20ver%20as%20carnes%20bovinas." target="_blank"><span>🥩</span><div><b>Carnes Bovinas</b><small>Cortes selecionados</small></div><i class="fa-solid fa-chevron-right"></i></a>
+          <a href="https://wa.me/5512981364840?text=Olá!%20Quero%20ver%20os%20espetinhos." target="_blank"><span>🔥</span><div><b>Espetos & Medalhões</b><small>Prontos para a churrasqueira</small></div><i class="fa-solid fa-chevron-right"></i></a>
+          <a href="https://wa.me/5512981364840?text=Olá!%20Quero%20conhecer%20os%20kits%20para%20churrasco." target="_blank"><span>📦</span><div><b>Kits para Churrasco</b><small>Praticidade e economia</small></div><i class="fa-solid fa-chevron-right"></i></a>
+        </div>
+      </section>
+
+      <section id="delivery" class="delivery">
+        <div class="bike"><i class="fa-solid fa-motorcycle"></i></div>
+        <h2>Seu pedido chegou!</h2>
+        <p>Escolha suas carnes, mande uma mensagem e deixe o resto com a gente.</p>
+        <a href="https://wa.me/5512981364840" target="_blank" class="delivery-btn">
+          <i class="fa-brands fa-whatsapp"></i> PEDIR AGORA
+        </a>
+      </section>
+
+      <a class="location" href="https://www.google.com/maps/search/?api=1&query=Avenida+Princesa+Isabel+1660+Santana+São+José+dos+Campos+SP" target="_blank" rel="noopener">
+        <i class="fa-solid fa-location-dot"></i>
+        <span><b>Visite nossa loja</b><small>Avenida Princesa Isabel, 1660 • Santana</small></span>
+        <i class="fa-solid fa-chevron-right"></i>
+      </a>
+    </main>
+
+    <footer>
+      <div class="social">
+        <a href="https://www.instagram.com/acougue80cao/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/5512981364840" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+      <b>AÇOUGUE 80ÇÃO</b>
+      <small>Carne boa é aqui. 🥩</small>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', e => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
